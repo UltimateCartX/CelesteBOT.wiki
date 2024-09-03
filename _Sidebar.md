@@ -1,5 +1,5 @@
 - Commands
-- - Dialog
-- - List
-- - Config
+ - Dialog
+ - List
+ - Config
 - Source
