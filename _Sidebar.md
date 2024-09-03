@@ -3,6 +3,6 @@
   - [List](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
   - [Config](https://github.com/UltimateCartX/CelesteBOT/wiki/Config)
 - Source
-  - [File structure](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
-  - [Adding stuff](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
-  - [Troubleshooting](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
+  - [File structure](https://github.com/UltimateCartX/CelesteBOT/wiki/File-structure)
+  - [Adding stuff](https://github.com/UltimateCartX/CelesteBOT/wiki/Adding-stuff)
+  - [Troubleshooting](https://github.com/UltimateCartX/CelesteBOT/wiki/Troubleshooting)
