@@ -1,0 +1,1 @@
+The /config command allows you see or edit the bot configuration
