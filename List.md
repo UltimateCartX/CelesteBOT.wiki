@@ -1,4 +1,4 @@
-The /list command allows you to list the portrait list of a character.
+The /list command allows you to list the portraits of a character.
 
 The bot will send the list in a nicely formatted embed.
 
