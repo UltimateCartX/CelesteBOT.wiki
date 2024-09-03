@@ -1,7 +1,7 @@
 # Description
 The /dialog is the main command of the bot, allowing you to create a new dialog box.
 
-The dialog box will be either send by the bot directly, or by a webhook depending on the configuration.
+The dialog box will be either send by the bot directly, or by a webhook depending on the [configuration](https://github.com/UltimateCartX/CelesteBOT/wiki/Config).
 # Usage
 | Option (\*Required) | Description | Example |
 | ------------------- | ----------- | ----------- |
