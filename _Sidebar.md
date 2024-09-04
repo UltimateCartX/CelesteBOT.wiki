@@ -1,7 +1,7 @@
 - Commands
-  - [Dialog](https://github.com/UltimateCartX/CelesteBOT/wiki/Dialog)
-  - [List](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
-  - [Config](https://github.com/UltimateCartX/CelesteBOT/wiki/Config)
+  - [/dialog](https://github.com/UltimateCartX/CelesteBOT/wiki/Dialog)
+  - [/list](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
+  - [/config](https://github.com/UltimateCartX/CelesteBOT/wiki/Config)
 - Source
   - [File structure](https://github.com/UltimateCartX/CelesteBOT/wiki/File-structure)
   - [Adding stuff](https://github.com/UltimateCartX/CelesteBOT/wiki/Adding-stuff)
