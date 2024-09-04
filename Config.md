@@ -1,4 +1,5 @@
-The /config command allows you see or edit the bot configuration. The configuration is per-server and only members with the "Manage Server" can use this command.
+The /config command allows you see or edit the bot configuration.  
+The configuration is per-server and only members with the "Manage Server" can use this command.
 
 | Configuration | Description | Example |
 | -------- | -------- | -------- |
