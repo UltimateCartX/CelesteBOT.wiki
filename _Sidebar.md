@@ -2,7 +2,7 @@
   - [/dialog](https://github.com/UltimateCartX/CelesteBOT/wiki/Dialog)
   - [/list](https://github.com/UltimateCartX/CelesteBOT/wiki/List)
   - [/config](https://github.com/UltimateCartX/CelesteBOT/wiki/Config)
-- Source
+- Customization
   - [File structure](https://github.com/UltimateCartX/CelesteBOT/wiki/File-structure)
   - [Adding stuff](https://github.com/UltimateCartX/CelesteBOT/wiki/Adding-stuff)
   - [Troubleshooting](https://github.com/UltimateCartX/CelesteBOT/wiki/Troubleshooting)
