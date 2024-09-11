@@ -95,6 +95,13 @@ The easiest way to create a new locale is to copy the "en-US.json", rename it to
     "command.dialog.subcommand.theo_mirror.description": "",
     "command.dialog.reply": "",
 
+    "command.postcard.name.strict": "postcard",
+    "command.postcard.description": "Create a new postcard",
+    "command.postcard.option.to.name.strict": "to",
+    "command.postcard.option.to.description": "The name of the recipient",
+    "command.postcard.option.content.name.strict": "content",
+    "command.postcard.option.content.description": "The content of the postcard",
+
     "command.list.name.strict": "",
     "command.list.description": "",
     "command.list.option.name.strict": "",
@@ -114,7 +121,7 @@ The easiest way to create a new locale is to copy the "en-US.json", rename it to
 ```
 # Adding a new character
 ## The .json file
-First you need to create a new .json file in the "characters" folder. The name of this is file is going to be used to fetch the character's portrait image files and localization keys, so avoid putting uppercase, space and/or special characters. The name that will be displayed to users will be defined later in the "locales" folder.
+First you need to create a new .json file in the `./data/characters/` folder. The name of this is file is going to be used to fetch the character's portrait image files and localization keys, so avoid putting uppercase, space and/or special characters. The name that will be displayed to users will be defined later in the "locales" folder.
 
 For now your .json file should look like this:
 ```json
@@ -134,7 +141,7 @@ Below here is an exemple of a character .json file named "Steve Craft":
 }
 ```
 ## Portrait image files
-Then you need to add your character's portrait image files. They must be in a .png format and for now in a 215x215 resolution (or 860x860 if you want your portrait to stick out of the dialog box like Badeline's Freak B portrait). They must be placed in `./assets/portraits/{character}` where `{character}` is the file name of your character's .json file. The name of your portrait must match the name you defined in that .json file.
+Then you need to add your character's portrait image files. They must be in a .png format, and must be placed in `./assets/portraits/{character}` where `{character}` is the file name of your character's .json file. The name of your portrait has to match the name you defined in that .json file.
 ## Localization keys
 Finally you need to define the localization keys of your character. There are three keys that are required:
 - `"character.{character}.name"`
