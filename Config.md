@@ -3,4 +3,4 @@ The configuration is per-server and only members with the "Manage Server" can us
 
 | Configuration | Description | Example |
 | -------- | -------- | -------- |
-| webhook_mode | Whether or not the bot should send dialog boxes through a webhook. The webhook will mimic the user who executed the command. | webhook_mode: False: ![](https://github.com/UltimateCartX/CelesteBOT/blob/main/wiki/reply.png) webhook_mode: True: ![](https://github.com/UltimateCartX/CelesteBOT/blob/main/wiki/webhook.png) |
+| webhook_mode | Whether or not the bot should send dialog boxes through a webhook. The webhook will mimic the user who executed the command. | webhook_mode: False: ![](https://github.com/UltimateCartX/CelesteBOT/blob/main/repo/wiki/reply.png) webhook_mode: True: ![](https://github.com/UltimateCartX/CelesteBOT/blob/main/repo/wiki/webhook.png) |
